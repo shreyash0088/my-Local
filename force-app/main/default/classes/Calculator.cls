@@ -5,7 +5,6 @@ public class Calculator {
       //  Integer a = 10;
       //  Integer b= 20;
         Integer c = a + b;          
-        system.debug(c);
        return(c);
   
     }
